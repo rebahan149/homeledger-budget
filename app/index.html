@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — a household budget book that adds itself up</title>
+<meta name="description" content="A working household budget planner: income and expense entries by category, a monthly summary, a category breakdown, savings goals and a 50/30/20 view — all in the page, nothing sent anywhere.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap mast-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark">HL</span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>The household budget book</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/entries">Entries</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/rule">50/30/20</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> keeps its book in this page only — no account, no network, nothing stored.
+    The Hartley household preloaded here is a worked example: delete their entries and type your own,
+    and every total, chart and goal follows. Reloading restores the example.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="state.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
